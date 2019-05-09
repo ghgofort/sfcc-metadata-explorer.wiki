@@ -6,15 +6,12 @@ This project is still in development, and is not released on the VSCode marketpl
 # Overview
 This wiki provides some documentation about the sfcc-metadata-explorer project, what its purpose is, and how the project is structured.
 
-## What is SFCC Metadata Explorer?
-The SFCC Metadata Explorer is an extension for the VSCode editor and is meant to help speed up the development process for Sales Force Commerce Cloud developers. This is the code repository for the development of that code editor extension.
+## Purpose
+The SFCC Metadata Explorer is an open source MIT licensed project and this Wiki is intended to help anyone who would like to fork this repository for their own project, contribute to this project, or use the code from this project as a learning tool. This documentation is a sort of very basic technical specification document since obviously nothing that formal exists for my personal side projects.
 
-### Work that is complete:
-* Can view what system & custom objects are defined on your instance.
-    * Right now this is all in one list with the (Custom Object) added after the object name.
-    * The plan is to separate the two into two separate root categories in order to shorten the list that one needs to sort through in order to find what they need.
-* Can view the system or custom objects attributes, and the details of the system object attributes:
-
+## Building the Code
+The code build process for this project uses webpack to bundle the code.
+The code for this project is created in TypeScript which is transpiled into JavaScript before being minified and packaged as an extension or a VSIX format single file package. 
 
 ### Work to complete
 * The explorer window will provide actions available in the context menu to create system object attributes, or custom object definitions in an SFCC instance, directly from your VSCode editor.
