@@ -1,5 +1,7 @@
 # Use Cases
 
+This page contains documentation of some of the use-cases for this extension. Not all use cases have been documented at this time.
+
 ## UC01 - Get full system-objecttype-extensions.xml from SFCC Instance:
 
 ### Prerequisites
